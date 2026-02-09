@@ -24,7 +24,6 @@
   // Tubing Fluid data
   let headPressure = '2';
   let pressureGradient = '0,2';
-  let pressureGradient2 = '0,2';
 
   // Taper Parameters data
   let taperRows = [
@@ -86,7 +85,7 @@
 
 <div class="app">
   <Header
-    userName="WELL NAME"
+    userName="WELL NAME Surnam"
     userStatus="Online"
     userInitial="Z"
     userName_fullName="Name Surname"
@@ -181,13 +180,6 @@
                 </div>
                 <InputGroup bind:value={pressureGradient} unit="psi/ft" />
               </div>
-              <div class="form-group">
-                <div class="label-with-info">
-                  <label>Pressure Gradient 2</label>
-                  <InfoIcon tooltip="Secondary pressure gradient in psi/ft" />
-                </div>
-                <InputGroup bind:value={pressureGradient2} unit="psi/ft" />
-              </div>
             </div>
           </div>
         </Collapsible>
@@ -263,7 +255,7 @@
         <Button variant="secondary" on:click={resetToDefault}>
           Reset to default
         </Button>
-        <Button variant="danger" class_="apply-button" on:click={applySettings}>
+        <Button variant="primary" on:click={applySettings}>
           Apply
         </Button>
       </div>
@@ -419,19 +411,6 @@
     gap: var(--space-4);
     padding-top: var(--space-6);
     border-top: none;
-  }
-
-  :global(.apply-button) {
-    background-color: #FF0033 !important;
-    border-color: #FF0033 !important;
-  }
-
-  :global(.apply-button:hover:not(:disabled)) {
-    background-color: #E6002E !important;
-  }
-
-  :global(.apply-button:active:not(:disabled)) {
-    background-color: #CC0029 !important;
   }
 
   @media (max-width: 768px) {
