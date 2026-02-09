@@ -183,4 +183,24 @@
       align-items: stretch;
     }
   }
+
+  .settings-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    padding: var(--space-3) var(--space-5);
+    background-color: var(--color-action-primary);
+    color: white;
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    transition: all var(--motion-normal) var(--easing-standard);
+  }
+
+  .settings-link:hover {
+    background-color: var(--color-action-primary);
+    opacity: 0.9;
+    transform: translateX(4px);
+  }
 </style>
