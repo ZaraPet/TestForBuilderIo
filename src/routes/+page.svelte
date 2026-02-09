@@ -22,6 +22,13 @@
   <main class="main-content">
     <div class="container">
       <section class="section">
+        <h2>Component Library Demo</h2>
+        <p>
+          <a href="/settings" class="settings-link">Go to Settings Page →</a>
+        </p>
+      </section>
+
+      <section class="section">
         <h2>Input Components</h2>
         <Input
           label="Label (optional)"
