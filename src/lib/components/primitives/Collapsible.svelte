@@ -46,10 +46,10 @@
 
 <style>
   .collapsible {
-    border: 1px solid var(--color-border-subtle);
-    border-radius: var(--radius-md);
-    background-color: var(--color-bg-surface);
-    overflow: hidden;
+    border-bottom: 1px solid var(--color-border-subtle);
+    border-radius: 0;
+    background-color: transparent;
+    overflow: visible;
   }
 
   .collapsible-header {
@@ -57,15 +57,16 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: var(--space-4) var(--space-5);
+    padding: var(--space-4) 0;
     background-color: transparent;
     border: none;
     cursor: pointer;
-    transition: background-color var(--motion-normal) var(--easing-standard);
+    transition: opacity var(--motion-normal) var(--easing-standard);
   }
 
   .collapsible-header:hover {
-    background-color: var(--color-bg-app);
+    background-color: transparent;
+    opacity: 0.8;
   }
 
   .header-content {
