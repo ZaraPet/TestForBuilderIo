@@ -173,11 +173,12 @@
   }
 
   .section {
-    background-color: var(--color-bg-surface);
+    background-color: transparent;
     padding: var(--space-6);
-    border-radius: var(--radius-lg);
+    border-radius: 0;
     margin-bottom: var(--space-6);
-    border: 1px solid var(--color-border-subtle);
+    border: none;
+    border-bottom: 1px solid var(--color-border-subtle);
   }
 
   .section h2 {
