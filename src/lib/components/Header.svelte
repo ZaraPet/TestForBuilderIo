@@ -13,7 +13,7 @@
   let showUserMenu = false;
 
   const handleSettingsClick = () => {
-    console.log('Settings clicked');
+    window.location.href = '/settings';
   };
 
   const handleNotificationsClick = () => {
