@@ -24,6 +24,7 @@
   // Tubing Fluid data
   let headPressure = '2';
   let pressureGradient = '0,2';
+  let pressureGradient2 = '0,2';
 
   // Taper Parameters data
   let taperRows = [
