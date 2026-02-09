@@ -101,7 +101,7 @@
   }
 
   .collapsible-content {
-    padding: 0 var(--space-5) var(--space-5) var(--space-5);
+    padding: 0 0 var(--space-4) 0;
     animation: slideDown var(--motion-normal) var(--easing-standard);
   }
 
