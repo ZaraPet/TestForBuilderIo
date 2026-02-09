@@ -137,7 +137,20 @@
                   <label>Stroke Length</label>
                   <InfoIcon tooltip="Length of the stroke in meters" />
                 </div>
-                <InputGroup bind:value={strokeLength} unit="m" />
+                <div class="stroke-length-container">
+                  <InputGroup bind:value={strokeLength} unit="m" />
+                  <IconButton
+                    variant="ghost"
+                    size="md"
+                    ariaLabel="Calculate stroke length"
+                    on:click={calculateStrokeLength}
+                    class="calculate-button"
+                  >
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M4 8H16M4 12H16M8 4V16M12 4V16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                  </IconButton>
+                </div>
               </div>
             </div>
           </div>
