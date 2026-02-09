@@ -268,13 +268,11 @@
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    background-color: var(--color-bg-app);
   }
 
   .settings-page {
     flex: 1;
     padding: var(--space-6);
-    background-color: var(--color-bg-app);
   }
 
   .settings-container {
