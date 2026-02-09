@@ -274,6 +274,7 @@
   .settings-page {
     flex: 1;
     padding: var(--space-6);
+    background-color: var(--color-bg-app);
   }
 
   .settings-container {
@@ -284,7 +285,7 @@
   .settings-sections {
     display: flex;
     flex-direction: column;
-    gap: var(--space-4);
+    gap: 0;
     margin-bottom: var(--space-6);
   }
 
@@ -359,8 +360,8 @@
 
   .taper-table-container {
     overflow-x: auto;
-    border-radius: var(--radius-md);
-    border: 1px solid var(--color-border-subtle);
+    border-radius: 0;
+    border: none;
   }
 
   .taper-table {
@@ -371,7 +372,7 @@
 
   .table-header {
     display: table-row;
-    background-color: var(--color-bg-app);
+    background-color: transparent;
   }
 
   .header-cell {
@@ -411,7 +412,7 @@
     justify-content: flex-end;
     gap: var(--space-4);
     padding-top: var(--space-6);
-    border-top: 1px solid var(--color-border-subtle);
+    border-top: none;
   }
 
   @media (max-width: 768px) {
