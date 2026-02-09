@@ -353,6 +353,20 @@
     color: var(--color-text-primary);
   }
 
+  .stroke-length-container {
+    display: flex;
+    align-items: flex-end;
+    gap: var(--space-2);
+  }
+
+  .stroke-length-container :global(.input-group-wrapper) {
+    flex: 1;
+  }
+
+  .stroke-length-container :global(.calculate-button) {
+    flex-shrink: 0;
+  }
+
   .load-range-container {
     display: flex;
     flex-direction: column;
