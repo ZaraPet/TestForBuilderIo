@@ -211,13 +211,6 @@
                 </div>
                 <InputGroup bind:value={pressureGradient} unit="psi/ft" />
               </div>
-              <div class="form-group">
-                <div class="label-with-info">
-                  <label>Pressure Gradient 2</label>
-                  <InfoIcon tooltip="Secondary pressure gradient in psi/ft" />
-                </div>
-                <InputGroup bind:value={pressureGradient2} unit="psi/ft" />
-              </div>
             </div>
           </div>
         </Collapsible>
