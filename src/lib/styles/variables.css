@@ -1,0 +1,41 @@
+/* Design Tokens */
+:root {
+  /* Neutral Colors */
+  --neutral-30: rgba(225, 230, 235, 1);
+  --neutral-40: rgba(203, 209, 214, 1);
+  --neutral-90: rgba(50, 60, 71, 1);
+  
+  /* Primary Color */
+  --primary: #08F;
+  --primary-rgb: 0, 136, 255;
+  
+  /* Text Colors */
+  --text-primary: rgba(0, 0, 0, 0.87);
+  --text-secondary: rgba(107, 115, 122, 1);
+  --text-inverse: rgba(255, 255, 255, 0.87);
+  
+  /* Spacing */
+  --spacing-8: 8px;
+  --spacing-10: 10px;
+  --spacing-12: 12px;
+  --spacing-16: 16px;
+  --spacing-20: 20px;
+  --spacing-24: 24px;
+  --spacing-32: 32px;
+  
+  /* Typography */
+  --font-family-primary: 'Inter', -apple-system, Roboto, Helvetica, sans-serif;
+  --font-family-secondary: 'Roboto', -apple-system, Roboto, Helvetica, sans-serif;
+  
+  /* Font Sizes */
+  --font-size-14: 14px;
+  --font-size-16: 16px;
+  --font-size-18: 18px;
+  --font-size-20: 20px;
+  
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 50%;
+}
