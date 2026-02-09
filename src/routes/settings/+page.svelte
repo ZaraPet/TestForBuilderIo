@@ -85,7 +85,7 @@
 
 <div class="app">
   <Header
-    userName="WELL NAME"
+    userName="WELL NAME Surnam"
     userStatus="Online"
     userInitial="Z"
     userName_fullName="Name Surname"
