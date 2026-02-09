@@ -1,9 +1,17 @@
 <script>
-  import { Header, MainActions, Button, Input, Badge, IconButton } from '$lib';
+  import { Header, MainActions, Button, Input, InputGroup, Select, Badge, IconButton, Collapsible, InfoIcon } from '$lib';
   import '$lib/styles/variables.css';
 
   let inputValue = '';
   let isPlaying = false;
+  let selectValue = '';
+  let inputWithUnit = '100';
+
+  const selectOptions = [
+    { value: 'option1', label: 'Option 1' },
+    { value: 'option2', label: 'Option 2' },
+    { value: 'option3', label: 'Option 3' }
+  ];
 </script>
 
 <svelte:head>
