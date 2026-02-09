@@ -113,6 +113,42 @@
           </IconButton>
         </div>
       </section>
+
+      <section class="section">
+        <h2>Select Dropdown</h2>
+        <Select
+          bind:value={selectValue}
+          options={selectOptions}
+          placeholder="Choose an option"
+          label="Select an option"
+        />
+      </section>
+
+      <section class="section">
+        <h2>Input with Unit</h2>
+        <InputGroup
+          bind:value={inputWithUnit}
+          unit="kg"
+          label="Weight"
+          placeholder="Enter weight"
+        />
+      </section>
+
+      <section class="section">
+        <h2>Collapsible Section</h2>
+        <Collapsible title="Click to expand" open={false}>
+          <p>This is the collapsible content. You can put anything here!</p>
+          <Button variant="primary">Action Button</Button>
+        </Collapsible>
+      </section>
+
+      <section class="section">
+        <h2>Info Icon with Tooltip</h2>
+        <div style="display: flex; align-items: center; gap: var(--space-2);">
+          <span>Hover over the icon</span>
+          <InfoIcon tooltip="This is helpful information!" />
+        </div>
+      </section>
     </div>
   </main>
 </div>
