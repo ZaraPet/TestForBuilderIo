@@ -255,7 +255,7 @@
         <Button variant="secondary" on:click={resetToDefault}>
           Reset to default
         </Button>
-        <Button variant="primary" on:click={applySettings}>
+        <Button variant="danger" on:click={applySettings}>
           Apply
         </Button>
       </div>
