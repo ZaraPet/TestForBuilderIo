@@ -11,6 +11,7 @@
   // Well data
   let wellName = '';
   let wellDescription = '';
+  let wellLocation = '';
 
   // Geometry data
   let strokeLength = '3,5';
@@ -24,7 +25,6 @@
   // Tubing Fluid data
   let headPressure = '2';
   let pressureGradient = '0,2';
-  let pressureGradient2 = '0,2';
 
   // Taper Parameters data
   let taperRows = [
