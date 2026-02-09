@@ -1,25 +1,26 @@
 <script>
   import { cn } from '$lib/utils/classNameUtils';
+  import '$lib/styles/variables.css';
 
-  export let variant = 'primary'; // 'primary' | 'secondary'
+  export let variant = 'primary'; // 'primary' | 'secondary' | 'danger'
   export let size = 'md'; // 'sm' | 'md' | 'lg'
   export let disabled = false;
   export let type = 'button';
   export let class_ = '';
 
   const variants = {
-    primary: 'bg-[#08F] text-white hover:bg-blue-600 active:bg-blue-700',
-    secondary: 'bg-white text-gray-900 border border-gray-300 hover:bg-gray-50 active:bg-gray-100'
+    primary: 'btn-primary',
+    secondary: 'btn-secondary',
+    danger: 'btn-danger'
   };
 
   const sizes = {
-    sm: 'px-3 py-1.5 text-sm',
-    md: 'px-4 py-2.5 text-base',
-    lg: 'px-6 py-3 text-lg'
+    sm: 'btn-sm',
+    md: 'btn-md',
+    lg: 'btn-lg'
   };
 
-  const baseClass = 'font-roboto font-400 rounded transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 disabled:opacity-50 disabled:cursor-not-allowed';
-
+  const baseClass = 'btn-base';
   const buttonClass = cn(baseClass, variants[variant], sizes[size], class_);
 </script>
 
@@ -34,16 +35,92 @@
 </button>
 
 <style>
-  :global {
-    @import '$lib/styles/variables.css';
+  .btn-base {
+    font-family: var(--font-family-base);
+    font-weight: var(--font-weight-medium);
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--motion-normal) var(--easing-standard);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    user-select: none;
+    line-height: var(--line-height-tight);
   }
 
-  button {
-    font-family: var(--font-family-secondary);
-    font-size: var(--font-size-18);
-    font-weight: 400;
-    line-height: 1;
-    border: none;
-    cursor: pointer;
+  /* Variants */
+  .btn-primary {
+    background-color: var(--color-action-primary);
+    color: white;
+    border-color: var(--color-action-primary);
+  }
+
+  .btn-primary:hover:not(:disabled) {
+    opacity: 0.9;
+    box-shadow: var(--shadow-md);
+  }
+
+  .btn-primary:active:not(:disabled) {
+    opacity: 0.8;
+  }
+
+  .btn-secondary {
+    background-color: var(--color-bg-surface);
+    color: var(--color-text-primary);
+    border-color: var(--color-border);
+  }
+
+  .btn-secondary:hover:not(:disabled) {
+    background-color: var(--color-bg-panel);
+    border-color: var(--color-border-focus);
+  }
+
+  .btn-secondary:active:not(:disabled) {
+    background-color: var(--color-bg-panel);
+  }
+
+  .btn-danger {
+    background-color: var(--color-action-danger);
+    color: white;
+    border-color: var(--color-action-danger);
+  }
+
+  .btn-danger:hover:not(:disabled) {
+    opacity: 0.9;
+    box-shadow: var(--shadow-md);
+  }
+
+  .btn-danger:active:not(:disabled) {
+    opacity: 0.8;
+  }
+
+  /* Sizes */
+  .btn-sm {
+    padding: var(--space-1) var(--space-2);
+    font-size: var(--font-size-sm);
+  }
+
+  .btn-md {
+    padding: var(--space-2) var(--space-4);
+    font-size: var(--font-size-md);
+  }
+
+  .btn-lg {
+    padding: var(--space-3) var(--space-6);
+    font-size: var(--font-size-lg);
+  }
+
+  /* Disabled state */
+  button:disabled {
+    opacity: var(--opacity-disabled);
+    cursor: not-allowed;
+  }
+
+  /* Focus state */
+  button:focus-visible {
+    outline: 2px solid var(--color-border-focus);
+    outline-offset: 2px;
   }
 </style>

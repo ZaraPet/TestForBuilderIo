@@ -36,6 +36,16 @@
         <div class="button-group">
           <Button variant="primary">Primary Button</Button>
           <Button variant="secondary">Secondary Button</Button>
+          <Button variant="danger">Danger Button</Button>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Button Sizes</h2>
+        <div class="button-group">
+          <Button variant="primary" size="sm">Small</Button>
+          <Button variant="primary" size="md">Medium</Button>
+          <Button variant="primary" size="lg">Large</Button>
         </div>
       </section>
 
@@ -58,73 +68,112 @@
           <Badge variant="error">Error</Badge>
         </div>
       </section>
+
+      <section class="section">
+        <h2>Icon Buttons</h2>
+        <div class="button-group">
+          <IconButton variant="default" size="md" ariaLabel="Settings">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+              <path d="M10 7a3 3 0 1 1 0 6 3 3 0 0 1 0-6z" />
+              <path
+                fill-rule="evenodd"
+                d="M10.293 3.293a1 1 0 0 1 1.414 0l2 2a1 1 0 0 0 1.414-1.414l-2-2a3 3 0 0 0-4.242 0l-2 2a1 1 0 1 0 1.414 1.414l2-2zM10 11a1 1 0 1 0 0 2h.01a1 1 0 1 0 0-2H10z"
+                clip-rule="evenodd"
+              />
+            </svg>
+          </IconButton>
+          <IconButton variant="ghost" size="md" ariaLabel="More">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+              <path d="M10 6a2 2 0 1 1 0-4 2 2 0 0 1 0 4zM10 12a2 2 0 1 1 0-4 2 2 0 0 1 0 4zM10 18a2 2 0 1 1 0-4 2 2 0 0 1 0 4z" />
+            </svg>
+          </IconButton>
+          <IconButton variant="primary" size="md" ariaLabel="Delete">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="white">
+              <path
+                fill-rule="evenodd"
+                d="M9 2a1 1 0 0 0-.894.553L7.382 4H4a1 1 0 0 0 0 2v10a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V6a1 1 0 0 0 0-2h-3.382l-.724-1.447A1 1 0 0 0 11 2H9zM7 8a1 1 0 0 1 2 0v6a1 1 0 1 1-2 0V8zm5-1a1 1 0 0 0-1 1v6a1 1 0 1 0 2 0V8a1 1 0 0 0-1-1z"
+                clip-rule="evenodd"
+              />
+            </svg>
+          </IconButton>
+        </div>
+      </section>
     </div>
   </main>
 </div>
 
 <style>
-  :global {
-    @import '$lib/styles/variables.css';
-  }
-
-  :global(body) {
-    margin: 0;
-    padding: 0;
-    font-family: var(--font-family-primary);
-    background-color: #f5f5f5;
-  }
-
   .app {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    background-color: var(--color-bg-app);
   }
 
   .main-content {
     flex: 1;
-    padding: var(--spacing-32);
+    padding: var(--space-8);
   }
 
   .container {
-    max-width: 1200px;
+    max-width: 1280px;
     margin: 0 auto;
+    width: 100%;
   }
 
   .section {
-    background-color: white;
-    padding: var(--spacing-24);
+    background-color: var(--color-bg-surface);
+    padding: var(--space-6);
     border-radius: var(--radius-lg);
-    margin-bottom: var(--spacing-24);
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    margin-bottom: var(--space-6);
+    border: 1px solid var(--color-border-subtle);
   }
 
   .section h2 {
     margin-top: 0;
-    margin-bottom: var(--spacing-16);
-    color: var(--text-primary);
-    font-size: 24px;
-    font-weight: 600;
+    margin-bottom: var(--space-4);
+    color: var(--color-text-primary);
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-semibold);
   }
 
   .button-group,
   .badge-group {
     display: flex;
-    gap: var(--spacing-16);
+    gap: var(--space-4);
     flex-wrap: wrap;
+    align-items: center;
   }
 
   @media (max-width: 768px) {
     .main-content {
-      padding: var(--spacing-16);
+      padding: var(--space-4);
     }
 
     .section {
-      padding: var(--spacing-16);
+      padding: var(--space-4);
+      margin-bottom: var(--space-4);
     }
 
     .button-group,
     .badge-group {
-      gap: var(--spacing-12);
+      gap: var(--space-3);
+    }
+  }
+
+  @media (max-width: 480px) {
+    .main-content {
+      padding: var(--space-3);
+    }
+
+    .section {
+      padding: var(--space-3);
+    }
+
+    .button-group,
+    .badge-group {
+      flex-direction: column;
+      align-items: stretch;
     }
   }
 </style>

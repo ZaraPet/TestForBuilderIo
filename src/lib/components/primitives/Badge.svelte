@@ -1,26 +1,26 @@
 <script>
   import { cn } from '$lib/utils/classNameUtils';
+  import '$lib/styles/variables.css';
 
   export let variant = 'default'; // 'default' | 'primary' | 'success' | 'warning' | 'error'
   export let size = 'md'; // 'sm' | 'md' | 'lg'
   export let class_ = '';
 
   const variants = {
-    default: 'bg-neutral-40 text-gray-900',
-    primary: 'bg-primary text-white',
-    success: 'bg-green-500 text-white',
-    warning: 'bg-yellow-500 text-white',
-    error: 'bg-red-500 text-white'
+    default: 'badge-default',
+    primary: 'badge-primary',
+    success: 'badge-success',
+    warning: 'badge-warning',
+    error: 'badge-error'
   };
 
   const sizes = {
-    sm: 'px-2 py-1 text-xs font-500',
-    md: 'px-3 py-1.5 text-sm font-500',
-    lg: 'px-4 py-2 text-base font-500'
+    sm: 'badge-sm',
+    md: 'badge-md',
+    lg: 'badge-lg'
   };
 
-  const baseClass = 'inline-flex items-center justify-center rounded-full font-roboto';
-
+  const baseClass = 'badge-base';
   const badgeClass = cn(baseClass, variants[variant], sizes[size], class_);
 </script>
 
@@ -29,11 +29,55 @@
 </div>
 
 <style>
-  :global {
-    @import '$lib/styles/variables.css';
+  .badge-base {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-full);
+    font-family: var(--font-family-base);
+    font-weight: var(--font-weight-medium);
+    line-height: var(--line-height-tight);
   }
 
-  div {
-    font-family: var(--font-family-secondary);
+  /* Variants */
+  .badge-default {
+    background-color: var(--color-bg-panel);
+    color: var(--color-text-primary);
+  }
+
+  .badge-primary {
+    background-color: var(--color-action-primary);
+    color: white;
+  }
+
+  .badge-success {
+    background-color: var(--color-status-success);
+    color: white;
+  }
+
+  .badge-warning {
+    background-color: var(--color-status-warning);
+    color: white;
+  }
+
+  .badge-error {
+    background-color: var(--color-status-error);
+    color: white;
+  }
+
+  /* Sizes */
+  .badge-sm {
+    padding: var(--space-1) var(--space-2);
+    font-size: var(--font-size-xs);
+  }
+
+  .badge-md {
+    padding: var(--space-1) var(--space-3);
+    font-size: var(--font-size-sm);
+  }
+
+  .badge-lg {
+    padding: var(--space-2) var(--space-4);
+    font-size: var(--font-size-md);
   }
 </style>

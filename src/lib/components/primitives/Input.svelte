@@ -1,4 +1,6 @@
 <script>
+  import '$lib/styles/variables.css';
+
   export let label = '';
   export let placeholder = '';
   export let value = '';
@@ -35,11 +37,11 @@
     {type}
     {placeholder}
     {disabled}
+    class={error ? 'input-error' : ''}
     on:input
     on:change
     on:blur
     on:focus
-    class={error ? 'error' : ''}
     {...$$restProps}
   />
 
@@ -53,24 +55,21 @@
 </div>
 
 <style>
-  :global {
-    @import '$lib/styles/variables.css';
-  }
-
   .input-wrapper {
     display: flex;
     flex-direction: column;
-    gap: var(--spacing-8);
+    gap: var(--space-2);
   }
 
   label {
     display: flex;
     align-items: center;
-    gap: var(--spacing-8);
-    font-family: var(--font-family-primary);
-    font-size: var(--font-size-16);
-    font-weight: 400;
-    color: var(--text-primary);
+    gap: var(--space-2);
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-md);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-text-primary);
+    line-height: var(--line-height-tight);
   }
 
   .label-text {
@@ -78,46 +77,60 @@
   }
 
   .optional-badge {
-    font-size: var(--font-size-14);
-    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+    font-weight: var(--font-weight-regular);
   }
 
   input {
-    padding: 12px 16px;
-    border: 1px solid var(--neutral-30);
-    border-radius: var(--radius-lg);
-    font-family: var(--font-family-primary);
-    font-size: var(--font-size-16);
-    color: var(--text-primary);
-    background-color: white;
-    transition: border-color 0.2s, box-shadow 0.2s;
+    padding: var(--space-2) var(--space-4);
+    border: 1px solid var(--color-input-border);
+    border-radius: var(--radius-md);
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-md);
+    color: var(--color-text-primary);
+    background-color: var(--color-input-bg);
+    transition: border-color var(--motion-normal) var(--easing-standard),
+                box-shadow var(--motion-normal) var(--easing-standard);
+    line-height: var(--line-height-normal);
+  }
+
+  input::placeholder {
+    color: var(--color-text-muted);
   }
 
   input:focus {
     outline: none;
-    border-color: var(--primary);
-    box-shadow: 0 0 0 3px rgba(0, 136, 255, 0.1);
+    border-color: var(--color-input-border-focus);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
   }
 
   input:disabled {
-    background-color: var(--neutral-30);
+    background-color: var(--color-bg-surface);
+    color: var(--color-text-disabled);
     cursor: not-allowed;
-    opacity: 0.6;
+    opacity: var(--opacity-disabled);
   }
 
-  input.error {
-    border-color: #ef4444;
+  input.input-error {
+    border-color: var(--color-status-error);
+  }
+
+  input.input-error:focus {
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
   }
 
   .error-text {
-    font-family: var(--font-family-primary);
-    font-size: var(--font-size-14);
-    color: #ef4444;
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-sm);
+    color: var(--color-status-error);
+    font-weight: var(--font-weight-medium);
   }
 
   .help-text {
-    font-family: var(--font-family-primary);
-    font-size: var(--font-size-14);
-    color: var(--text-secondary);
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+    font-weight: var(--font-weight-regular);
   }
 </style>

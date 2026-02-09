@@ -1,6 +1,7 @@
 <script>
   import Badge from './primitives/Badge.svelte';
   import IconButton from './primitives/IconButton.svelte';
+  import '$lib/styles/variables.css';
 
   export let userName = 'WELL NAME';
   export let userStatus = 'Online';
@@ -106,32 +107,29 @@
 </header>
 
 <style>
-  :global {
-    @import '$lib/styles/variables.css';
-  }
-
   .header {
     display: flex;
     width: 100%;
     height: 72px;
     align-items: center;
-    gap: var(--spacing-32);
-    padding: 0 var(--spacing-20);
-    background-color: white;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    gap: var(--space-8);
+    padding: 0 var(--space-5);
+    background-color: var(--color-bg-surface);
+    border-bottom: 1px solid var(--color-border-subtle);
+    box-shadow: var(--shadow-xs);
   }
 
   .left-section {
     display: flex;
     align-items: center;
-    gap: var(--spacing-12);
+    gap: var(--space-3);
     flex: 0 0 auto;
   }
 
   .logo {
     display: flex;
-    padding-right: var(--spacing-12);
-    border-right: 1px solid var(--neutral-30);
+    padding-right: var(--space-3);
+    border-right: 1px solid var(--color-border-subtle);
     height: 100%;
     align-items: center;
   }
@@ -148,18 +146,18 @@
   }
 
   .brand-name {
-    font-family: var(--font-family-primary);
-    font-size: var(--font-size-20);
-    font-weight: 400;
-    color: var(--text-primary);
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-text-primary);
     line-height: 1;
   }
 
   .brand-status {
-    font-family: var(--font-family-primary);
-    font-size: var(--font-size-16);
-    font-weight: 400;
-    color: var(--text-primary);
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-regular);
+    color: var(--color-text-secondary);
     line-height: 1;
   }
 
@@ -167,7 +165,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: var(--spacing-24);
+    gap: var(--space-6);
     flex: 1;
     margin-left: auto;
   }
@@ -180,22 +178,22 @@
 
   .notification-badge {
     position: absolute;
-    top: -8px;
-    right: -8px;
+    top: calc(-1 * var(--space-2));
+    right: calc(-1 * var(--space-2));
     width: 29px;
     height: 29px;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: var(--font-size-14);
-    color: var(--neutral-90);
+    font-size: var(--font-size-sm);
+    color: var(--color-text-primary);
   }
 
   .user-section {
     display: flex;
     justify-content: flex-end;
     align-items: center;
-    gap: var(--spacing-12);
+    gap: var(--space-3);
     cursor: pointer;
     flex-direction: row;
   }
@@ -206,15 +204,15 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    font-family: var(--font-family-secondary);
-    font-size: var(--font-size-18);
-    font-weight: 400;
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-medium);
   }
 
   .user-avatar {
     width: 32px;
     height: 32px;
-    border-radius: 50%;
+    border-radius: var(--radius-full);
     overflow: hidden;
     flex-shrink: 0;
   }
@@ -223,14 +221,14 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    opacity: 0.64;
+    opacity: var(--opacity-muted);
   }
 
   .user-name {
-    font-family: var(--font-family-secondary);
-    font-size: var(--font-size-18);
-    font-weight: 400;
-    color: var(--text-primary);
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-regular);
+    color: var(--color-text-primary);
     white-space: nowrap;
   }
 
@@ -241,8 +239,8 @@
   /* Responsive Design */
   @media (max-width: 768px) {
     .header {
-      gap: var(--spacing-16);
-      padding: 0 var(--spacing-16);
+      gap: var(--space-4);
+      padding: 0 var(--space-4);
     }
 
     .branding {
@@ -254,15 +252,15 @@
     }
 
     .right-section {
-      gap: var(--spacing-16);
+      gap: var(--space-4);
     }
   }
 
   @media (max-width: 480px) {
     .header {
       height: 64px;
-      gap: var(--spacing-12);
-      padding: 0 var(--spacing-12);
+      gap: var(--space-3);
+      padding: 0 var(--space-3);
     }
 
     .user-initial {
@@ -270,7 +268,7 @@
     }
 
     .right-section {
-      gap: var(--spacing-8);
+      gap: var(--space-2);
     }
   }
 </style>
