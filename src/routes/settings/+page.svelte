@@ -75,6 +75,16 @@
     console.log('Reset to default');
   };
 
+  const calculateStrokeLength = () => {
+    // Convert meters to centimeters
+    const valueInMeters = parseFloat(strokeLength.replace(',', '.'));
+    if (!isNaN(valueInMeters)) {
+      const valueInCentimeters = valueInMeters * 100;
+      strokeLength = valueInCentimeters.toString().replace('.', ',');
+      console.log(`Converted ${valueInMeters}m to ${strokeLength}cm`);
+    }
+  };
+
   const applySettings = () => {
     console.log('Apply settings');
   };
