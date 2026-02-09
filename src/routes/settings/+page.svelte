@@ -124,6 +124,13 @@
                 </div>
                 <Input bind:value={wellDescription} placeholder="" />
               </div>
+              <div class="form-group">
+                <div class="label-with-info">
+                  <label>Location</label>
+                  <InfoIcon tooltip="Location of the well" />
+                </div>
+                <Input bind:value={wellLocation} placeholder="" />
+              </div>
             </div>
           </div>
         </Collapsible>
