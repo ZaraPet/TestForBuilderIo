@@ -255,7 +255,7 @@
         <Button variant="secondary" on:click={resetToDefault}>
           Reset to default
         </Button>
-        <Button variant="danger" on:click={applySettings}>
+        <Button variant="danger" class_="apply-button" on:click={applySettings}>
           Apply
         </Button>
       </div>
@@ -411,6 +411,19 @@
     gap: var(--space-4);
     padding-top: var(--space-6);
     border-top: none;
+  }
+
+  :global(.apply-button) {
+    background-color: #FF0033 !important;
+    border-color: #FF0033 !important;
+  }
+
+  :global(.apply-button:hover:not(:disabled)) {
+    background-color: #E6002E !important;
+  }
+
+  :global(.apply-button:active:not(:disabled)) {
+    background-color: #CC0029 !important;
   }
 
   @media (max-width: 768px) {
