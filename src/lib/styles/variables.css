@@ -1,0 +1,218 @@
+/* ======================================================
+   DESIGN TOKENS — Single Source of Truth
+   ====================================================== */
+
+:root {
+  /* --------------------------------------------------
+     COLOR TOKENS (semantic, NOT visual)
+     -------------------------------------------------- */
+  
+  /* Neutral Scale */
+  --neutral-10: #f8f9fb;
+  --neutral-20: #eef0f3;
+  --neutral-30: #e1e4e8;
+  --neutral-40: #cfd4da;
+  --neutral-50: #b7bdc6;
+  --neutral-60: #9aa1ac;
+  --neutral-70: #6f7680;
+  --neutral-80: #3f454d;
+  --neutral-90: #1f2328;
+
+  /* Borders */
+  --color-border-subtle: var(--neutral-30);
+  --color-border: var(--neutral-40);
+  --color-border-strong: var(--neutral-50);
+  --color-border-default: var(--neutral-60);
+  --color-border-muted: var(--neutral-50);
+  --color-border-focus: #3b82f6;
+
+  /* Text */
+  --color-text-primary: var(--neutral-90);
+  --color-text-secondary: var(--neutral-80);
+  --color-text-muted: var(--neutral-60);
+  --color-text-disabled: var(--neutral-50);
+  --color-text-inverse: var(--neutral-10);
+
+  /* Inputs */
+  --color-input-bg: #ffffff;
+  --color-input-border: var(--neutral-40);
+  --color-input-border-focus: var(--neutral-70);
+
+  /* Backgrounds */
+  --color-bg-app: var(--neutral-10);
+  --color-bg-surface: var(--neutral-20);
+  --color-bg-panel: var(--neutral-40);
+  --color-bg-overlay: var(--neutral-50);
+
+  /* Actions */
+  --color-action-primary: #3b82f6;
+  --color-action-secondary: #6b7280;
+  --color-action-danger: #ef4444;
+
+  /* Status */
+  --color-status-success: #22c55e;
+  --color-status-warning: #f59e0b;
+  --color-status-error: #ef4444;
+  --color-status-info: #0ea5e9;
+
+  /* --------------------------------------------------
+     TYPOGRAPHY TOKENS
+     -------------------------------------------------- */
+
+  --font-family-base: 'Roboto', system-ui, -apple-system, sans-serif;
+  --font-family-mono: 'Roboto Mono', monospace;
+
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 22px;
+  --font-size-xxl: 28px;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+
+  /* --------------------------------------------------
+     SPACING TOKENS (4px-based scale)
+     -------------------------------------------------- */
+
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* --------------------------------------------------
+     RADIUS TOKENS
+     -------------------------------------------------- */
+
+  --radius-none: 0;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* --------------------------------------------------
+     ELEVATION / SHADOW TOKENS
+     -------------------------------------------------- */
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.45);
+
+  /* --------------------------------------------------
+     OPACITY TOKENS
+     -------------------------------------------------- */
+
+  --opacity-disabled: 0.4;
+  --opacity-muted: 0.6;
+  --opacity-overlay: 0.85;
+
+  /* --------------------------------------------------
+     MOTION TOKENS
+     -------------------------------------------------- */
+
+  --motion-fast: 120ms;
+  --motion-normal: 200ms;
+  --motion-slow: 320ms;
+
+  --easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --easing-emphasized: cubic-bezier(0.4, 0, 0, 1);
+
+  /* --------------------------------------------------
+     Z-INDEX TOKENS
+     -------------------------------------------------- */
+
+  --z-base: 0;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal: 1000;
+  --z-toast: 1100;
+  --z-overlay: 1200;
+}
+
+/* Global styles using tokens */
+html {
+  font-family: var(--font-family-base);
+  line-height: var(--line-height-normal);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-app);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-bg-app);
+  color: var(--color-text-primary);
+}
+
+a {
+  font-weight: var(--font-weight-medium);
+  color: var(--color-action-primary);
+  text-decoration: inherit;
+  transition: color var(--motion-normal) var(--easing-standard);
+}
+
+a:hover {
+  color: var(--color-status-info);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+}
+
+h1 {
+  font-size: var(--font-size-xxl);
+}
+
+h2 {
+  font-size: var(--font-size-xl);
+}
+
+h3 {
+  font-size: var(--font-size-lg);
+}
+
+button {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border-default);
+  padding: 0.6em 1.2em;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-medium);
+  font-family: inherit;
+  background-color: var(--color-bg-panel);
+  color: var(--color-text-primary);
+  cursor: pointer;
+  transition: border-color var(--motion-normal) var(--easing-standard),
+              background-color var(--motion-normal) var(--easing-standard),
+              color var(--motion-normal) var(--easing-standard);
+}
+
+button:hover {
+  border-color: var(--color-border-focus);
+}
+
+button:focus,
+button:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
